@@ -82,9 +82,12 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|email_notification_audit_id| int(11)|NOT NULL||AUTO_INCREMENT|Primary key| 
+| email_subject|varchar(255)|NOT NULL||DEFAULT ''|| 
+|recipients |json |NOT NULL|||| 
+| request_id |varchar(150) |DEFAULT NULL|||| 
+|created_date |timestamp  |NOT NULL|||| 
+|modified_date |timestamp  |DEFAULT NULL|||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -95,7 +98,18 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
 </summary>
-
+<ol>
+<li>CREATE DATABASE email_notification_db;</li>
+<li>CREATE TABLE email_notification_audit (
+  email_notification_audit_id int(11) NOT NULL AUTO_INCREMENT,
+  email_subject varchar(255) NOT NULL DEFAULT '',
+  recipients json NOT NULL,
+  request_id varchar(150) DEFAULT NULL,
+  created_date timestamp NOT NULL,
+  modified_date timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (email_notification_audit_id)
+);</li>
+</ol>
 <bloquote>
 <strong>The code repository must contain: </strong>
 <ol>
