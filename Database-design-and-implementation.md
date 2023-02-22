@@ -47,6 +47,8 @@ You can get a maximum of 5 points after completing this section. More detailed e
 
 # Database design and implementation
 
+We have used MySQL for creating the following database model. We use this for tracking or auditing the emails that are being sent through the API and keeping their records.
+
 ## Database design
 <We have used MySQL for creating the following database model. We use this for tracking or auditing the emails that are being sent through the API and keeping their records.>
 <summary>
