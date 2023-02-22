@@ -48,7 +48,7 @@ You can get a maximum of 5 points after completing this section. More detailed e
 # Database design and implementation
 
 ## Database design
-<details>
+<We have used MySQL for creating the following database model. We use this for tracking or auditing the emails that are being sent through the API and keeping their records.>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
