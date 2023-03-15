@@ -5,5 +5,4 @@
 |Windula Kularatne|         |                 
 |Achira Hendalage|         |                
 |Sameera Gamage|         |                   
-|Kavindu Magalage|         |                               
-|Evaluation mode |      |                   
+|Kavindu Magalage|         |                                               
