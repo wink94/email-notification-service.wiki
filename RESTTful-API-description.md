@@ -80,7 +80,7 @@ This service is used to send emails in bulk, including both to users and to prog
 
 A description of the main concepts for the Forum API could be: 
 
-<em>"This email service is a friendly and effective tool designed to help organizations connect with their audience and drive engagement through personalized email campaigns. With its user-friendly interface and flexible communication capabilities, it's easy for users to create and manage email newsletters. This service can be also used to internally notify other services In the event of a internal system failure."</em>
+<em>"Our email service is a powerful and user-friendly tool that enables organizations to connect with their audience and increase engagement through personalized email campaigns. With its intuitive interface and flexible communication capabilities, users can easily create and manage email newsletters to suit their needs. In addition to its marketing functions, this service can also be used to send internal notifications to other services in the event of an internal system failure. This makes our email service a versatile and reliable tool for both external and internal communication."</em>
 
 Include a diagram which shows the relations among concepts.
 
