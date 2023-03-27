@@ -97,6 +97,7 @@ This section is important because it outlines the concepts that you will later i
 ---
 This email service is a friendly and effective tool designed to help organizations connect with their audience and drive engagement through personalized email campaigns. With its user-friendly interface and flexible communication capabilities, it's easy for users to create and manage email newsletters. This service can be also used to internally notify other services In the event of a internal system failure.
 
+![Architecture Diagram](./architecutre.png)
 ## API uses
 <details>
 <summary>
