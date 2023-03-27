@@ -55,9 +55,8 @@ A really short version of an overview for the RESTful Web API could be:
 </details>
 
 ---
-
 :pencil2: *Write your description here*
-
+---
 Sending emails in bulk is a super helpful tool for companies and organizations. With this, they can reach lots of people at once and save time compared to sending individual emails. Not only that, but it's also a lifesaver when there's a problem with the system. Quickly getting the word out to the right people can help solve any issues faster and make sure everything is running smoothly.
 
 
@@ -67,7 +66,7 @@ This API acts as a microservice of a larger system enabling other services in th
 
 
 This service is used to send emails in bulk, including both to users and to programmers in case of system issues. The service provides the capability to send a large number of emails efficiently and effectively. The specific implementation details and guidelines for using this service are not specified.
----
+
 
 
 ## Main concepts and relations
