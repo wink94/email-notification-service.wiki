@@ -138,7 +138,10 @@ The options which have been included in the API have the same operations like, s
 
 
 
-:pencil2: *Write your text here*
+:pencil2: The main operation in the API described here has some similar operations to the current services like Mailchimp. In this service, the initial task is to pick the template for the email, then adding the content that is required by the user, then select the people who are receiving this set of emails, then sending the email to the bulk receivers.
+
+The options which have been included in the API have the same operations like, selecting or using the template, then adding the message fields, then adding the receiving audience, then sending the emails. This service which has been mentioned in the project can customize the templates too.
+
 
 ---
 
