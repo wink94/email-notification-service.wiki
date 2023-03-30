@@ -113,6 +113,7 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 
 :pencil2: *Write your text here*
+
 Email marketing campaigns: You can use your API to create and send newsletters to your email subscribers for marketing campaigns.
 
 News updates: Use the API to send news updates or notifications to your subscribers. For example, you could send out a daily or weekly newsletter with curated news articles.
