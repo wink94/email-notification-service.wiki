@@ -83,13 +83,12 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|email_notification_audit_id| int(11)|NOT NULL|primary key of the table|AUTO_INCREMENT|Primary key| 
-| email_subject|varchar(255)|NOT NULL|subject of the email table|DEFAULT ''|| 
-|recipients |json |NOT NULL|receipeint of the email request||| 
-| request_id |varchar(150) |DEFAULT NULL|ses request id||| 
-|created_date |timestamp  |NOT NULL|||| 
-|modified_date |timestamp  |DEFAULT NULL|||| 
+|recipient_id|int|NOT NULL|primary key of the table|AUTO_INCREMENT|Primary key|
+|recipient_name|varchar(255)|NOT NULL|name of the recipient| | |
+|email_addresses|json |NOT NULL|list of email addresses for the recipient| | |
+|active|tinyint|NOT NULL|flag to indicate if the recipient is active or inactive| | |
+|created_date|timestamp|NOT NULL|timestamp indicating when the recipient was created| | |
+|modified_date|timestamp|DEFAULT NULL|timestamp indicating when the recipient was last modified| | |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
