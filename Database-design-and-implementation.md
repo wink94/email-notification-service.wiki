@@ -81,6 +81,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+Recipient Database 
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |recipient_id|int|NOT NULL|primary key of the table|AUTO_INCREMENT|Primary key|
@@ -89,6 +91,21 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |active|tinyint|NOT NULL|flag to indicate if the recipient is active or inactive| | |
 |created_date|timestamp|NOT NULL|timestamp indicating when the recipient was created| | |
 |modified_date|timestamp|DEFAULT NULL|timestamp indicating when the recipient was last modified| | |
+
+Template Email Notification Audit Database 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|email_notification_audit_id| int(11)|NOT NULL|primary key of the table|AUTO_INCREMENT|Primary key| 
+| email_subject|varchar(255)|NOT NULL|subject of the email table|DEFAULT ''|| 
+|recipient_id |int | |foreign key referencing recipient table| |Foreign key|
+|template_id |int | |foreign key referencing template table| |Foreign key|
+| request_id |varchar(150) |DEFAULT NULL|ses request id||| 
+|created_date |timestamp  |NOT NULL|||| 
+|modified_date |timestamp  |DEFAULT NULL|||| 
+
+
+Template Database 
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
