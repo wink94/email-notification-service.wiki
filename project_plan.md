@@ -28,3 +28,15 @@ Architecture Diagram
 The main operation in the API described here has some similar operations to the current services like Mailchimp. In this service, the initial task is to pick the template for the email, then adding the content that is required by the user, then select the people who are receiving this set of emails, then sending the email to the bulk receivers.
 
 The options which have been included in the API have the same operations like, selecting or using the template, then adding the message fields, then adding the receiving audience, then sending the emails. This service which has been mentioned in the project can customize the templates too.
+
+In addition to that, These email notification API s are used to send automated emails to users whenever any event occurs in an application. When the basic operations are considered, these events can include new user registrations, order confirmations, requests for password reset, new user log on or payment confirmations. Most of the operations can be done by some notification services but  they are limited to those operations. For example, 
+	
+1. SendGrid
+2. Mailgun
+3. Amazon SES
+4. Twilio SendGrid EMail API
+
+Can be considered. SendGrid offers features like, email templates, delivery optimizations and email analytics. Mailgun has features like email validation, spam filtering, and sending bulk emails. Then Amazon SES service provides scalable services mostly business oriented. Finally the Twilio SendGrid email API is a cloud based email API and this allows the users to send and receive emails from and to their applications.
+
+All these services are working with interfaces which are used to interact with the email service providers infrastructure. What these APIs do is make things easy and surpass any complexities of managing email servers and filtering spam emails and other user defined tasks related to email services. For example, in an E-commerce web site, if the owner wants to send an email notification to the customers about their purchases or about new products, or even a specific notification when they purchase something, an email notification service can be used to automate that process. Usually, the API service requests an account of the owner and then they provide the API key to operate the service in the web site. Then after integrating the service in the web site, the owner can automate the email service requirements in the web site. In most of the occasions, a set of back end coding should be integrated in the web site back end for these services to work.
+
