@@ -114,17 +114,17 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: *Write your text here*
 
-Email marketing campaigns: You can use your API to create and send newsletters to your email subscribers for marketing campaigns.
+-Email marketing campaigns: You can use your API to create and send newsletters to your email subscribers for marketing campaigns.
 
-News updates: Use the API to send news updates or notifications to your subscribers. For example, you could send out a daily or weekly newsletter with curated news articles.
+-News updates: Use the API to send news updates or notifications to your subscribers. For example, you could send out a daily or weekly newsletter with curated news articles.
 
-Event updates: If you're running an event, you can use the API to send updates and reminders to attendees. This can include important dates, schedules, and last-minute changes.
+-Event updates: If you're running an event, you can use the API to send updates and reminders to attendees. This can include important dates, schedules, and last-minute changes.
 
-Promotions and special offers: You can use the API to send out promotions and special offers to your subscribers. This can be a great way to boost sales and keep your customers engaged.
+-Promotions and special offers: You can use the API to send out promotions and special offers to your subscribers. This can be a great way to boost sales and keep your customers engaged.
 
-Internal communications: You can use the API to send internal newsletters or updates to your team. This can be a great way to keep everyone on the same page and ensure that everyone is up to date on important information.
+-Internal communications: You can use the API to send internal newsletters or updates to your team. This can be a great way to keep everyone on the same page and ensure that everyone is up to date on important information.
 
-Surveys and feedback: Use the API to send out surveys or feedback forms to your subscribers. This can be a great way to gather feedback from your customers and improve your products or services
+-Surveys and feedback: Use the API to send out surveys or feedback forms to your subscribers. This can be a great way to gather feedback from your customers and improve your products or services
 
 
 ## Related work
