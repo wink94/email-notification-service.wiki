@@ -90,14 +90,17 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |created_date|timestamp|NOT NULL|timestamp indicating when the recipient was created| | |
 |modified_date|timestamp|DEFAULT NULL|timestamp indicating when the recipient was last modified| | |
 
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|recipient_id|int|NOT NULL|primary key of the table|AUTO_INCREMENT|Primary key|
-|recipient_name|varchar(255)|NOT NULL|name of the recipient| | |
-|email_addresses|json |NOT NULL|list of email addresses for the recipient| | |
-|active|tinyint|NOT NULL|flag to indicate if the recipient is active or inactive| | |
-|created_date|timestamp|NOT NULL|timestamp indicating when the recipient was created| | |
-|modified_date|timestamp|DEFAULT NULL|timestamp indicating when the recipient was last modified| | |
+|template_id|int|NOT NULL|primary key of the table|AUTO_INCREMENT|Primary key|
+|template_name|varchar(255)|NOT NULL|name of the template| | |
+|template_body|json| |body of the template| | |
+|active|tinyint|NOT NULL|flag to indicate if the template is active or inactive| | |
+|created_date|timestamp|NOT NULL|timestamp indicating when the template was created| | |
+|modified_date|timestamp|DEFAULT NULL|timestamp indicating when the template was last modified| | |
+|template_subject|varchar(255)| |subject of the email template| | |
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
