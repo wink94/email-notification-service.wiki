@@ -81,7 +81,11 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-Recipient Database 
+The system consists of three different databases: Recipient Database, Template Email Notification Audit Database, and Template Database.
+
+1. Recipient Database 
+
+* This table contains information about recipients of email notifications. It includes data such as the recipient's name, email addresses, active status, and timestamps indicating when the recipient was created and modified.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -93,6 +97,8 @@ Recipient Database
 |modified_date|timestamp|DEFAULT NULL|timestamp indicating when the recipient was last modified| | |
 
 Template Email Notification Audit Database 
+
+This table records data on the email notifications sent to recipients. It includes information such as the email subject, recipient ID, template ID, and timestamps for when the notification was created and modified. It also includes a request ID for the Simple Email Service (SES).
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -107,6 +113,7 @@ Template Email Notification Audit Database
 
 Template Database 
 
+This table contains the templates used for email notifications. It includes data such as the template name, body, active status, and timestamps indicating when the template was created and modified. It also includes a field for the subject of the email template.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -118,7 +125,7 @@ Template Database
 |modified_date|timestamp|DEFAULT NULL|timestamp indicating when the template was last modified| | |
 |template_subject|varchar(255)| |subject of the email template| | |
 
-The tables provided seem to be related to an email notification system. The Recipient Database table contains recipient-related information, such as their unique ID, name, email addresses, and other details. The Template Database table, on the other hand, contains the templates for email messages, including the template ID, template name, body of the template, and other relevant information. The Template Email Notification Audit Database table stores audit logs of sent email notifications, including the email notification ID, email subject, recipient ID, template ID, SES request ID, and other details.
+The Recipient Database table contains recipient-related information, such as their unique ID, name, email addresses, and other details. The Template Database table, on the other hand, contains the templates for email messages, including the template ID, template name, body of the template, and other relevant information. The Template Email Notification Audit Database table stores audit logs of sent email notifications, including the email notification ID, email subject, recipient ID, template ID, SES request ID, and other details.
 
 The Recipient Database and Template Email Notification Audit Database tables are linked to the Template Database table through foreign keys. The recipient ID column in the Template Email Notification Audit Database table and Recipient Database table link the two tables, while the template ID column in the Template Email Notification Audit Database table and the Template Database table link those two tables. This structure allows for easy tracking of sent email notifications and ensures that templates and recipients are linked to the correct emails.
 
