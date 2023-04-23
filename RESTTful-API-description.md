@@ -46,7 +46,7 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 
 <bloquote>
 
-A really short version of an overview for the RESTful Web API could be: 
+A really short version of an overview of the RESTful Web API could be: 
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] This API could exist as part of an online learning environment system where it is responsible for offering discussion forum features that can be included in other components of the learning environment. For example, a programming task (managed by a different component) can include its own discussion board managed by the discussion forum API[...]“</em>
 
@@ -57,7 +57,9 @@ A really short version of an overview for the RESTful Web API could be:
 ---
 :pencil2: *Write your description here*
 ---
-Email notification service is an API that can be used in almost any company for 
+Email notification service is an API that is vital for almost any organization or industry that communicates with a customer base. The 
+
+In today's world, email notification APIs are becoming increasingly important as they provide a reliable and efficient way for organizations to communicate with their customers. With the rise of e-commerce and online services, this email notification service can be easily used to improve their customer experience and keep their customers informed.
 
 Sending emails in bulk is a super helpful tool for companies and organizations. With this, they can reach lots of people at once and save time compared to sending individual emails. Not only that, but it's also a lifesaver when there's a problem with the system. Quickly getting the word out to the right people can help solve any issues faster and make sure everything is running smoothly.
 
