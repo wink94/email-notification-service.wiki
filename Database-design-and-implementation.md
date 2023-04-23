@@ -186,4 +186,4 @@ The Recipient Database and Template Email Notification Audit Database tables are
 |Implementation|Kavindu Ravishan|| 
 |Implementation|Windula Kularatne|| 
 |Implementation|Achira Hendalage|| 
-|Implementation|Windula Kularatne|| 
+|Implementation|Sameera Gamage|| 
