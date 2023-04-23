@@ -183,8 +183,8 @@ The Recipient Database and Template Email Notification Audit Database tables are
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Kavindu Ravishan|| 
+|Implementation|Windula Kularatne|| 
+|Implementation|Achira Hendalage|| 
+|Implementation|Windula Kularatne|| 
 |||| 
