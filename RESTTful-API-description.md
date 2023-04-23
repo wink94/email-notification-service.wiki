@@ -57,6 +57,8 @@ A really short version of an overview for the RESTful Web API could be:
 ---
 :pencil2: *Write your description here*
 ---
+Email notification service is an API that can be used in almost any company for 
+
 Sending emails in bulk is a super helpful tool for companies and organizations. With this, they can reach lots of people at once and save time compared to sending individual emails. Not only that, but it's also a lifesaver when there's a problem with the system. Quickly getting the word out to the right people can help solve any issues faster and make sure everything is running smoothly.
 
 
