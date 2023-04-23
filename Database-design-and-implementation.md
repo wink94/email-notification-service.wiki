@@ -123,6 +123,9 @@ Template Database
 
 ---
 
+![Database ER diagram (crow's foot) (1)](https://user-images.githubusercontent.com/125926016/233852950-5a424974-396b-4de6-8ed5-da4ea8d633b6.png)
+
+
 ## Database implementation
 <details>
 <summary>
