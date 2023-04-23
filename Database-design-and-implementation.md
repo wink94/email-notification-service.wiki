@@ -96,9 +96,9 @@ The system consists of three different databases: Recipient Database, Template E
 |created_date|timestamp|NOT NULL|timestamp indicating when the recipient was created| | |
 |modified_date|timestamp|DEFAULT NULL|timestamp indicating when the recipient was last modified| | |
 
-Template Email Notification Audit Database 
+2. Template Email Notification Audit Database 
 
-This table records data on the email notifications sent to recipients. It includes information such as the email subject, recipient ID, template ID, and timestamps for when the notification was created and modified. It also includes a request ID for the Simple Email Service (SES).
+* This table records data on the email notifications sent to recipients. It includes information such as the email subject, recipient ID, template ID, and timestamps for when the notification was created and modified. It also includes a request ID for the Simple Email Service (SES).
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -110,10 +110,9 @@ This table records data on the email notifications sent to recipients. It includ
 |created_date |timestamp  |NOT NULL|||| 
 |modified_date |timestamp  |DEFAULT NULL|||| 
 
+3. Template Database 
 
-Template Database 
-
-This table contains the templates used for email notifications. It includes data such as the template name, body, active status, and timestamps indicating when the template was created and modified. It also includes a field for the subject of the email template.
+* This table contains the templates used for email notifications. It includes data such as the template name, body, active status, and timestamps indicating when the template was created and modified. It also includes a field for the subject of the email template.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
