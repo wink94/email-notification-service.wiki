@@ -160,7 +160,7 @@ similarly, all the other resources are addressable through a unique identifier.
 Role - using unique code API provides facilities to delete edit and view role data
 
 
-**Statelessness** is a principle that emphasizes the avoidance of storing client session data on the server side. In our case, we utilize API keys to monitor user logins. These keys, which serve as authentication tokens, are generated and stored in the database. Users have the ability to access the server at any time by utilizing their API key.
+**Statelessness** - is a principle that emphasizes the avoidance of storing client session data on the server side. In our case, we utilize API keys to monitor user logins. These keys, which serve as authentication tokens, are generated and stored in the database. Users have the ability to access the server at any time by utilizing their API key.
 
 We have adopted an approach where we do not store authentication details on the client side. Instead, we provide authentication tokens in the headers of each request. This approach ensures that each request operates independently, unaffected by any previous requests made by the same client.
 
