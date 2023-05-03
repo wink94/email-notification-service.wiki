@@ -306,12 +306,12 @@ Users only have the ability to GET,PUT operations to their own resources Ex: upd
 
 ---
 
-## Resources allocation
+## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Kavindu Ravishan|| 
+|Implementation|Windula Kularatne|| 
+|Implementation|Achira Hendalage|| 
+|Implementation|Sameera Gamage|| 
 
 
