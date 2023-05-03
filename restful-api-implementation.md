@@ -331,8 +331,10 @@ Explain your caching decisions here. Include an explanation for every GET method
 ---
 
 :pencil2: *Write your text here*
-In this implementation, we re deliberately not using caching as we're using the caching features offered by the AWS platform on which our API is hosted.
+
 ---
+
+In this implementation, we're deliberately not using caching as we're using the caching features offered by the AWS platform on which our API is hosted.
 
 ### Authentication
 
