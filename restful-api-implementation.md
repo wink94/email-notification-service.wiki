@@ -157,7 +157,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 similarly, all the other resources are addressable through a unique identifier.
 
-Role - using unique code API provides facilities to delete edit and view role data
+1. > Template - using unique code API provides facilities to delete edit and view role data
 
 
 **Statelessness** - is a principle that emphasizes the avoidance of storing client session data on the server side. In our case, we utilize API keys to monitor user logins. These keys, which serve as authentication tokens, are generated and stored in the database. Users have the ability to access the server at any time by utilizing their API key.
