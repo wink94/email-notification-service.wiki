@@ -56,7 +56,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|addRecipients    |/v1/notification/email/recipient              |                      |POST                      |             |
+|addRecipients    |/v1/notification/email/recipient              |                      |POST                      |YES             |
 |getAllRecipients       |/v1/notification/email/recipient{recipientID}              |                      |GET                      |YES             |
 |getRecipientById     |/v1/notification/email/recipient{recipientID}              |                      |GET                     |YES             |
 |deleteRecipientById      |/v1/notification/email/recipient{recipientID}              |                      |DELETE                      |YES          |
