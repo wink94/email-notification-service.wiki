@@ -56,8 +56,21 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|addRecipients    |/v1/notification/email/recipient              |                      |POST                      |             |
+|getAllRecipients       |/v1/notification/email/recipient{recipientID}              |                      |GET                      |YES             |
+|getRecipientById     |/v1/notification/email/recipient{recipientID}              |                      |GET                     |YES             |
+|deleteRecipientById      |/v1/notification/email/recipient{recipientID}              |                      |DELETE                      |YES          |
+|updateRecipientById       |/v1/notification/email/recipient{recipientID}              |                      |PATCH                      |YES          |
+|addTemplates       |v1/notification/email/template/              |                      |POST                       |YES            |
+|getAllTemplates      |v1/notification/email/template/{templateID}              |                      |GET                      |YES             |
+|getTemplateById       |v1/notification/email/template/{templateID}              |                      |GET                      |YES             |
+|deleteTemplate      |v1/notification/email/template/{templateID}              |                      |DELETE                      |YES             |
+|updateTemplate       |v1/notification/email/template/{templateID}              |                      |PATCH                      |YES             |
+|pushNotification      |/v1/notification/email/push-notification              |                      |POST                      |YES             |
+|getAllEmailAudits      |v1/notification/email/push-notification              |                      |GET                      |YES             |
+|getEmailAuditBySubject       |v1/notification/email/email-subject/:emailSubject'              |                     |GET             |YES             |
+
+
 
 ---
 
