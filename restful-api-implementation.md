@@ -175,6 +175,7 @@ Similarly, all the other resources are addressable through a unique identifier.
 * http://localhost:3031/v1/notification/email/recipient/1 - Delete recipient by ID (DELETE)
 
 
+
 **Uniform Interface** - The guiding principle is to implement actions according to HTTP standards and use HTTP methods for those actions. For this we have used HTTP GET, POST, PUT, and DELETE methods. Also, all the requests and responses are using the JSON format.
 
 For example, the recipient list resource (v1/notification/email/recipient) endpoint contains GET/POST/DELETE/PATCH methods implemented in order to view, add, edit, and delete single recipient data.
