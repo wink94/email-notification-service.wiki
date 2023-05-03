@@ -316,7 +316,6 @@ The database schema of the project is as follows:
 `)`
 
 ---
-test
 
 ### Caching
 
