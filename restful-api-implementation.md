@@ -153,7 +153,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Write your text here*
 
-**Addressability **- All the resources in this email notification API can be reached through a unique identifier. As an example, the "getRecipientById"  resource has an endpoint to get recipient data by providing a unique recipient_id.
+**Addressability** - All the resources in this email notification API can be reached through a unique identifier. As an example, the "getRecipientById"  resource has an endpoint to get recipient data by providing a unique recipient_id.
 
 similarly, all the other resources are addressable through a unique identifier.
 
