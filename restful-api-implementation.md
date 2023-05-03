@@ -304,6 +304,10 @@ Admins have the privilege to perform GET,PUT,POST,DELETE operations on all the r
 
 Users only have the ability to GET,PUT operations to their own resources Ex: update their information
 
+Currently Templates and Recipients resources are protected by the authentication schema for admin. It is important that the admin have all the privileges including DELETE and EDIT all the resources.
+
+However, Users should have limited privileges. Users can only view their user data and edit it. User resources GET one user item and PUT endpoints are protected by both Admin and User authentication.
+
 ---
 
 ## Resources allocation 
