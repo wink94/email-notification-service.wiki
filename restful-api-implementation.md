@@ -297,6 +297,12 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil2: *Write your text here*
 
+There are two types of users currently in the system. Admins and Users
+
+Admins have the privilege to perform GET,PUT,POST,DELETE operations on all the resources
+
+Users only have the ability to GET,PUT operations to their own resources Ex: update their information
+
 ---
 
 ## Resources allocation
