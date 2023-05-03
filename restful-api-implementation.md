@@ -155,9 +155,44 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 **Addressability** - All the resources in this email notification API can be reached through a unique identifier. As an example, the "getRecipientById"  resource has an endpoint to get recipient data by providing a unique recipient_id.
 
-similarly, all the other resources are addressable through a unique identifier.
+Similarly, all the other resources are addressable through a unique identifier.
 
-1. > Template - using unique code API provides facilities to delete edit and view role data
+1. Template - using a unique address, API provides facilities to delete edit, and view template data
+* http://localhost:3031/v1/notification/email/template - Get all templates (GET)
+* http://localhost:3031/v1/notification/email/template/1 - Get template by ID (GET)
+* http://localhost:3031/v1/notification/email/template/1 - Update template by ID (PATCH)
+* http://localhost:3031/v1/notification/email/template/1 - Delete template by ID (DELETE)
+
+2. Notification - using a unique address, API provides facilities to send emails, get all email audits and get email audits by subject
+* http://localhost:3031/v1/notification/email/push-notification - Send email (POST)
+* http://localhost:3031/v1/notification/email/push-notification - get all email adits (GET)
+* http://localhost:3031/v1/notification/email/email-subject/:emailSubject'- get all emails by subject (GET)
+
+3. Recipient - using a unique request, API provides facilities to delete edit, and view recipient data
+* http://localhost:3031/v1/notification/email/recipient - Get all recipients (GET)
+* http://localhost:3031/v1/notification/email/recipient/1 - Get recipient by ID (GET)
+* http://localhost:3031/v1/notification/email/recipient/1 - Update recipient by ID (PATCH)
+* http://localhost:3031/v1/notification/email/recipient/1 - Delete recipient by ID (DELETE)
+
+
+**Uniform Interface** - The guiding principle is to implement actions according to HTTP standards and use HTTP methods for those actions. For this we have used HTTP GET, POST, PUT, and DELETE methods. Also, all the requests and responses are using the JSON format.
+
+For example, the recipient list resource (v1/notification/email/recipient) endpoint contains GET/POST/DELETE/PATCH methods implemented in order to view, add, edit, and delete single recipient data.
+
+1. GET
+   * Used to return a single recipient by ID
+   * Used to return all the recipients on the list
+
+2. POST
+   * Used to add a new recipient to the list
+
+3. Delete
+   * Used to delete a recipient from the list
+
+4. Patch
+   * Used to update recipients on the list.
+
+Similarly, The other resources involved with Notification & Template data have also been implemented following these standards.
 
 
 **Statelessness** - is a principle that emphasizes the avoidance of storing client session data on the server side. In our case, we utilize API keys to monitor user logins. These keys, which serve as authentication tokens, are generated and stored in the database. Users have the ability to access the server at any time by utilizing their API key.
@@ -165,6 +200,8 @@ similarly, all the other resources are addressable through a unique identifier.
 We have adopted an approach where we do not store authentication details on the client side. Instead, we provide authentication tokens in the headers of each request. This approach ensures that each request operates independently, unaffected by any previous requests made by the same client.
 
 For example, only an admin, who possesses an admin key, has the authority to perform actions such as retrieving the entire recipient list, adding a recipient, deleting a recipient, and editing recipient details. It is necessary to include the admin token in the header of each API call to perform these actions.
+
+ 
 
 On the other hand, other employees can only view their own data by utilizing their authentication token. Non-admin users are not granted access to view the employee list or perform actions such as creating or deleting an employee.
 
