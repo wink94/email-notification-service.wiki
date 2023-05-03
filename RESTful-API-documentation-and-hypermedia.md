@@ -122,10 +122,10 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-## Resources allocation
+## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Kavindu Ravishan|| 
+|Implementation|Windula Kularatne|| 
+|Implementation|Achira Hendalage|| 
+|Implementation|Sameera Gamage|| 
