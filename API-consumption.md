@@ -155,6 +155,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: *Add your diagrams here*
 
 ## Client implementation
+![Blank diagram](https://user-images.githubusercontent.com/125926016/236939694-ed71a454-861e-4704-8bc4-f76a43cd6c3c.png)
 
 <details>
 <summary>
