@@ -234,6 +234,12 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 ![Blank diagram (1)](https://user-images.githubusercontent.com/125926016/236940271-5825574e-e20f-4cf8-856d-acc99b16d5c2.png)
+
+|**Request** | **Method**|**Response**|**Response Data**|
+|:------: |:----------:|:----------------:|:----------------:|
+|genarete notification data|GET|notification json| json notifications |
+
+
 ## Auxiliary service implementation
 
 <details>
