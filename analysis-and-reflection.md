@@ -141,11 +141,10 @@ The course workload was quite demanding, but it allowed us to gain a good unders
 
 However, some of the exercises were challenging to understand, and we sometimes struggled to keep track of all the different components of the course. In terms of improvements, we would suggest that the MASON format requirement could be reconsidered, as it was difficult to find relevant resources and it doesn't seem to be widely used in industry. Instead, perhaps more focus could be placed on other topics, such as cloud computing or DevOps. Overall, though, we feel that this course provided us with a valuable learning experience.
 
-## Resources allocation
+## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Kavindu Ravishan|| 
+|Implementation|Windula Kularatne|| 
+|Implementation|Achira Hendalage|| 
+|Implementation|Sameera Gamage|| 
