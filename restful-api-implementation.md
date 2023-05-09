@@ -56,13 +56,13 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|RecipientList   |/v1/notification/email/recipient              |Registering a new recipient for emails                      |GET, POST                      |YES             |
-|RecipientItem       |/v1/notification/email/recipient{recipientID}              |Returning a list of all subscribed recipients                      |GET, POST, DELETE                      |YES             |
-|TemplateList       |v1/notification/email/template/              |Adding a template                      |GET, POST                       |YES            |
-|TemplateItem      |v1/notification/email/template/{templateID}              |Returns all the templates                       |GET, POST, DELETE                      |YES             |
-|Notification      |/v1/notification/email/push-notification              |Sending an email to subscribers                      |POST                      |YES             |
+|RecipientList   |v1/notification/email/recipient              |Returns a list of all subscribed recipients and adds a recipent to the list                      |GET, POST                      |YES             |
+|RecipientItem       |v1/notification/email/recipient/{recipientID}              |Adding/Updating/Deleting a recipient to/on/from the list                      |GET, PATCH, DELETE                      |YES             |
+|TemplateList       |v1/notification/email/template/              |Returns a list of all saved templates  and adds a template to the list                     |GET, POST                       |YES            |
+|TemplateItem      |v1/notification/email/template/{templateID}              |Adding/Updating/Deleting a template to/on/from the list                       |GET, PATCH, DELETE                      |YES             |
+|Notification      |v1/notification/email/push-notification              |Sending an email to subscribers                      |POST                      |YES             |
 |EmailAuditList      |v1/notification/email/push-notification              |Getting all email audits                      |GET, POST                      |YES             |
-|EmailAuditListItem       |v1/notification/email/email-subject/:emailSubject'              |Getting all email audits by subject                     |GET, POST, DELETE              |YES             |
+
 
 
 
@@ -249,7 +249,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 :bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
 </summary>
 <bloquote>
-Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
+Write a short description of your JSON schemas, including key decision-making for choosing how to validate each field. 
 </bloquote>
 </details>
 
@@ -271,44 +271,59 @@ For this project, we have mainly used 3 Schema validations implemented.
 * 'email_notification_audit_id','email_subject','request_id','created_date','modified_date' are required fields while 'recipient_id'.'template_id' are nullable fields. The primary key here is email_notification_audit_id.
 
 The database schema of the project is as follows:
-`CREATE DATABASE email_notification_db;`
 
-`CREATE TABLE `recipient` (`
-  ``recipient_id` int NOT NULL AUTO_INCREMENT,`
-  ``recipient_name` varchar(255) NOT NULL DEFAULT '',`
-  ``email_addresses` json NOT NULL,`
-  ``active` tinyint NOT NULL DEFAULT '1',`
-  ``created_date` timestamp NOT NULL,`
-  ``modified_date` timestamp NULL DEFAULT NULL,`
-  `PRIMARY KEY (`recipient_id`)`
-`);`
-
-
-`CREATE TABLE email_notification_audit (`
-  `email_notification_audit_id int NOT NULL AUTO_INCREMENT,`
-  `email_subject varchar(255) NOT NULL DEFAULT '',`
-  `request_id varchar(150) DEFAULT NULL,`
-  `created_date timestamp NOT NULL,`
-  `modified_date timestamp NULL DEFAULT NULL,`
-  `recipient_id int,`
-  `template_id int,`
-`PRIMARY KEY (email_notification_audit_id)`
-`);`
-
-`ALTER TABLE email_notification_audit`
-`ADD FOREIGN KEY (recipient_id) REFERENCES recipient(recipient_id);`
-
-`CREATE TABLE `template` (`
-  ``template_id` int NOT NULL AUTO_INCREMENT,`
-  ``template_name` varchar(255) NOT NULL DEFAULT '',`
-  ``template_body` json DEFAULT NULL,`
-  ``active` tinyint NOT NULL DEFAULT '1',`
-  ``created_date` timestamp NOT NULL,`
-  ``modified_date` timestamp NULL DEFAULT NULL,`
-  ``template_subject` varchar(255) DEFAULT NULL,`
-  `PRIMARY KEY (`template_id`)`
-`)`
-
+`
+const schemaDefinition = {
+  type: 'object',
+  properties: {
+    applicationName: {
+      type: 'string',
+      minLength: 1,
+      maxLength: 40,
+      pattern: '^([a-zA-Z])[a-zA-Z0-9-_]*$',
+    },
+    emailCategory: {
+      type: 'string',
+      minLength: 1,
+      maxLength: 40,
+      pattern: '^([a-zA-Z])[a-zA-Z0-9-_]*$',
+    },
+    template: {
+      type: 'string',
+      minLength: 1,
+      pattern: '^([a-zA-Z])[a-zA-Z0-9-_]*$',
+    },
+    templateData: {
+      type: 'object',
+    },
+    toAddresses: {
+      type: 'array',
+      minItems: 1,
+      items: { format: 'email', type: 'string', isNotEmpty: true },
+    },
+    ccAddresses: {
+      type: 'array',
+      items: { format: 'email', type: 'string', isNotEmpty: true },
+    },
+    bccAddresses: {
+      type: 'array',
+      items: { format: 'email', type: 'string', isNotEmpty: true },
+    },
+    templateId: {
+      type: 'number',
+    },
+    recipientId: {
+      type: 'number',
+    },
+  },
+  required: [
+    'applicationName',
+    'emailCategory',
+    'templateData',
+  ],
+  additionalProperties: false,
+};
+`
 ---
 
 ### Caching
