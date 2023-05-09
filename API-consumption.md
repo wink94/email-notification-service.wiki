@@ -81,7 +81,8 @@ The below table specifies the API resource/s that cover the client.
 | Retrieve all recipient  | v1/notification/email/recipient/   | GET         | 
 | Create template| v1/notification/email/template/ | POST | 
 | Modify/delete template| v1/notification/email/template/{templateID} | PUT, DELETE | 
-| Retrieve all template | v1/notification/email/template/ | GET         | 
+| Send a Notification | v1/notification/email/push-notification | POST | 
+| Retrieve all email audits | v1/notification/email/push-notification | GET, POST | 
 
 ### Functional requirements
 
