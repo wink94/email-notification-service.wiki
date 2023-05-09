@@ -56,8 +56,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|addRecipients    |/v1/notification/email/recipient              |Registering a new recipient for emails                      |POST                      |YES             |
-|getAllRecipients       |/v1/notification/email/recipient{recipientID}              |Returning a list of all subscribed recipients                      |GET                      |YES             |
+|RecipientList   |/v1/notification/email/recipient              |Registering a new recipient for emails                      |GET, POST                      |YES             |
+|RecipientItem       |/v1/notification/email/recipient{recipientID}              |Returning a list of all subscribed recipients                      |GET                      |YES             |
 |getRecipientById     |/v1/notification/email/recipient{recipientID}              |Getting a recipient by ID                    |GET                     |YES             |
 |deleteRecipientById      |/v1/notification/email/recipient{recipientID}              |Deleting a recipient by ID                      |DELETE                      |YES          |
 |updateRecipientById       |/v1/notification/email/recipient{recipientID}              |Updating recipient data                      |PATCH                      |YES          |
