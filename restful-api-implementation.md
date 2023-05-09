@@ -343,7 +343,8 @@ Explain your caching decisions here. Include an explanation for every GET method
 :pencil2: *Write your text here*
 
 ---
-In this implementation, we're deliberately not using caching as we're using the caching features offered by the AWS platform on which our API is hosted.
+
+This API has leveraged the infrastructure of AWS Lambda for caching purposes, which means that we have not implemented any caching mechanism within the API itself. By utilizing AWS Lambda's caching capabilities, we are able to improve the performance and efficiency of our API without having to build and maintain our own caching system.
 
 
 ### Authentication
