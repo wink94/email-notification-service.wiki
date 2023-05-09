@@ -173,11 +173,10 @@ All these services are working with interfaces which are used to interact with t
 ---
 
 
-## Resources allocation
+## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation|Kavindu Ravishan|| 
+|Implementation|Windula Kularatne|| 
+|Implementation|Achira Hendalage|| 
+|Implementation|Sameera Gamage|| 
