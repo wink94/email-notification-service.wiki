@@ -215,6 +215,8 @@ Amazon Cognito was used for authentication and user management. We used it to se
 
 Amazon SES (Simple Email Service) was used for sending email notifications to our users. We integrated our email notification service with Amazon SES to send emails to our users reliably and securely, and to ensure that the emails were delivered to their intended recipients. Amazon SES provides a scalable and cost-effective way to send email notifications, and we were able to leverage this service to provide a reliable and efficient email notification system for our users.
 
+We used AWS Lambda to cache the email audit entries retrieved from the database. This allowed us to reduce the response time for subsequent requests and avoid making unnecessary database calls. We leveraged the power of Lambda's automatic scaling feature to ensure that our caching layer was always available and responsive, even during times of high traffic.
+
 By leveraging the power and capabilities of these two AWS services, we were able to build a robust and secure email notification service that met the needs of our users.
 
 ### Functional requirements
