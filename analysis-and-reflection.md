@@ -137,6 +137,10 @@ Make sincere comments about the course. How this course could be improved? What 
 :pencil2: *Write here your text*
 ---
 
+The course workload was quite demanding, but it allowed us to gain a good understanding of various important concepts related to software engineering, such as REST APIs, microservices, and documentation. We appreciated the flexibility of the course deadlines and the support we received through the chat channel and 1-on-1 meetings.
+
+However, some of the exercises were challenging to understand, and we sometimes struggled to keep track of all the different components of the course. In terms of improvements, we would suggest that the MASON format requirement could be reconsidered, as it was difficult to find relevant resources and it doesn't seem to be widely used in industry. Instead, perhaps more focus could be placed on other topics, such as cloud computing or DevOps. Overall, though, we feel that this course provided us with a valuable learning experience.
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
