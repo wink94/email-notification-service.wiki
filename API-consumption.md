@@ -131,10 +131,10 @@ Draw a diagram of the client layout. Students can use any software they want to 
 :pencil2: *Add your diagrams here*
 
 ---
-![WhatsApp Image 2023-05-07 at 19 06 52](https://user-images.githubusercontent.com/125926016/236938311-7aaa4d58-615d-4e24-ac0d-73ef692efd58.jpg)
-![WhatsApp Image 2023-05-07 at 19 07 22](https://user-images.githubusercontent.com/125926016/236938355-b8ddbbce-7b88-4622-a45d-6b775bc01509.jpg)
-![WhatsApp Image 2023-05-07 at 19 07 47](https://user-images.githubusercontent.com/125926016/236938370-6f07ae98-c8ee-44f8-a080-cb751f401e62.jpg)
-![WhatsApp Image 2023-05-07 at 19 08 22](https://user-images.githubusercontent.com/125926016/236938374-c423554e-5b87-4b1f-98e4-f1a505c1d144.jpg)
+![WhatsApp Image 2023-05-07 at 19 06 52](https://github.com/kravishan/API-Ninjas-UI/assets/125926016/dc7ad5f8-d794-4118-a24c-e262ead69ef4)
+![WhatsApp Image 2023-05-07 at 19 07 22](https://github.com/kravishan/API-Ninjas-UI/assets/125926016/fd7f3aeb-4b21-4689-985d-191d791627b5)
+![WhatsApp Image 2023-05-07 at 19 07 47](https://github.com/kravishan/API-Ninjas-UI/assets/125926016/deb7cf5f-44cb-43aa-8fd8-9521783ebb04)
+![WhatsApp Image 2023-05-07 at 19 08 22](https://github.com/kravishan/API-Ninjas-UI/assets/125926016/f9fd847e-92cb-426b-94c4-61a8b8a4eb3d)
 
 ### Screen workflow
 
