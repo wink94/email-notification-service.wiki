@@ -209,6 +209,13 @@ You must provide a description of the service. You must clarify which are the go
 :pencil2: *Write your description here*
 
 ---
+For our email notification service, we utilized Amazon Web Services (AWS) as our cloud service provider. Specifically, we made use of two AWS services as Auxiliary Services - Amazon Cognito and Amazon SES.
+
+Amazon Cognito was used for authentication and user management. We used it to securely authenticate users who needed to access our email notification service, and to manage user accounts and permissions. This ensured that only authorized users could access and use our service, and that their personal data was kept secure.
+
+Amazon SES (Simple Email Service) was used for sending email notifications to our users. We integrated our email notification service with Amazon SES to send emails to our users reliably and securely, and to ensure that the emails were delivered to their intended recipients. Amazon SES provides a scalable and cost-effective way to send email notifications, and we were able to leverage this service to provide a reliable and efficient email notification system for our users.
+
+By leveraging the power and capabilities of these two AWS services, we were able to build a robust and secure email notification service that met the needs of our users.
 
 ### Functional requirements
 
