@@ -175,6 +175,8 @@ The Recipient Database and Template Email Notification Audit Database tables are
 </details>
 
 ---
+![er drawio](https://github.com/wink94/email-notification-service/assets/117048443/6fb55ad8-d7cf-4093-a8f0-aecad1457cec)
+
 
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
