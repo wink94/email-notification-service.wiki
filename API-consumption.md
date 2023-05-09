@@ -155,7 +155,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: *Add your diagrams here*
 
 ## Client implementation
-![Blank diagram](https://user-images.githubusercontent.com/125926016/236939694-ed71a454-861e-4704-8bc4-f76a43cd6c3c.png)
+![Blank diagram (2)](https://github.com/kravishan/API-Ninjas-UI/assets/125926016/9aa03589-f931-4a8b-a6d2-09134e96b62e)
 
 <details>
 <summary>
