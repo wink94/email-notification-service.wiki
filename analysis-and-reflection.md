@@ -58,6 +58,15 @@ Explain how you would improve your RESTful API and your client application. Try 
 :pencil2: *Write here your text*
 
 ---
+In the future, we plan to improve our email notification service in several ways. One area of improvement is to add support for email templates that allow users to customize the content and appearance of their emails. This will provide more flexibility and enable users to tailor their messages to different audiences.
+
+Another area for improvement is to implement more advanced email scheduling options. Currently, our service only supports immediate email delivery, but we plan to add the ability to schedule emails for future delivery or to send recurring emails at regular intervals.
+
+We also plan to enhance our system with additional email notification triggers, such as automatically sending confirmation emails to users when they sign up or receive an order, or sending reminder emails when an event or deadline is approaching.
+
+Furthermore, we plan to add support for multiple email service providers, beyond just AWS SES. This will enable users to choose their preferred email service and provide redundancy and failover capabilities in case of service outages.
+
+Finally, we plan to implement better logging and analytics capabilities to provide more insight into email delivery status and user engagement metrics. This will help users to track the success of their email campaigns and make data-driven decisions to improve their outreach efforts.
 
 ## Lessons learnt
 <details>
