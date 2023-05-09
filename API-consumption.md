@@ -75,7 +75,7 @@ Client features only support for Admin now.
 The below table specifies the API resource/s that cover the client.
 
 | Usecase           | Resource url                         | Supported Methods |
-|:------------------|:--------------------------------|:-----------|:------------------------------------------|
+|:------------------|:--------------------------------|:-----------|
 | Create recipient   | v1/notification/email/recipient/ | POST | 
 | Modify/delete recipient   | v1/notification/email/recipient/{recipientID} | PUT, DELETE | 
 | Retrieve all recipient  | v1/notification/email/recipient/   | GET         | 
