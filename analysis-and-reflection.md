@@ -87,7 +87,11 @@ Discuss in this section the things that you would have done differently if you s
 :pencil2: *Write here your text*
 ---
 
+In retrospect, there are a few things we would have done differently if we started the email notification service project after the course ends. One of the main things we realized is the importance of considering the end user's workflows when designing the API. During the initial development phase, we focused on building the API to handle the core functionalities of the service without taking into account the user's perspective. This led to some challenges when developing the client application as we had to provide additional information to the client to overcome some of the issues.
 
+Another lesson learned is the importance of testing and debugging early on in the development process. Although we were able to deliver the project on time, we encountered some issues during the testing phase that required additional time and effort to resolve. If we had dedicated more time to testing and debugging early on, we could have avoided some of these issues.
+
+Overall, we have gained valuable experience working with various technologies such as AWS Lambda, AWS Cognito, AWS SES, and Flask. We also learned the importance of using proper documentation tools such as Swagger and MASON formats to simplify the development process and ensure consistency in the API.
 
 ## Comments about the project
 <details>
@@ -107,6 +111,12 @@ Comment where you encountered the main difficulties while doing your project wor
 :pencil2: *Write here your text*
 
 ---
+
+Most Difficult Parts:
+The most challenging part of the project was integrating AWS SES with the email notification service. It required careful configuration of the email service and setting up the necessary security protocols to ensure that emails were sent securely and reliably. Another difficulty was implementing the caching mechanism using AWS Lambda, as it required a good understanding of how to manage and maintain serverless functions on AWS.
+
+Easier Tasks:
+Defining REST API endpoints using Flask was relatively straightforward, as it is a simple and intuitive framework for building web applications. Another easy task was setting up the basic database schema and client implementation, as the team had prior experience with SQL and ReactJS. Overall, it was a valuable learning experience that helped us develop new skills in AWS, Flask, and web application development.
 
 ## Comments about the course
 <details>
