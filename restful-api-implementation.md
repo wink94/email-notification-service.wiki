@@ -270,7 +270,7 @@ For this project, we have mainly used 3 Schema validations implemented.
 **Email notification audit schema**
 * 'email_notification_audit_id','email_subject','request_id','created_date','modified_date' are required fields while 'recipient_id'.'template_id' are nullable fields. The primary key here is email_notification_audit_id.
 
-The database schema of the project is as follows:
+As an example, the template data is validated as follows:
 
 `
 const schemaDefinition = {
@@ -323,6 +323,7 @@ const schemaDefinition = {
   ],
   additionalProperties: false,
 };
+
 `
 ---
 
