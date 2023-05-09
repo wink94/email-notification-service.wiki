@@ -272,7 +272,7 @@ For this project, we have mainly used 3 Schema validations implemented.
 
 As an example, the template data is validated as follows:
 
-`
+```
 const schemaDefinition = {
   type: 'object',
   properties: {
@@ -324,7 +324,7 @@ const schemaDefinition = {
   additionalProperties: false,
 };
 
-`
+```
 ---
 
 ### Caching
