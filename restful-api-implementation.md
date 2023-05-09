@@ -203,9 +203,9 @@ For example, the recipient list resource (v1/notification/email/recipient) endpo
 Similarly, The other resources involved with Notification & Template data have also been implemented following these standards.
 
 
-**Statelessness** - is a principle that emphasizes the avoidance of storing client session data on the server side. In our case, we utilize API keys to monitor user logins. These keys, which serve as authentication tokens, are generated and stored in the database. Users have the ability to access the server at any time by utilizing their API key.
+**Statelessness** - is a principle that emphasizes the avoidance of storing client session data on the server side. In our case, The server does not store any state regarding the client session on the server side in accordance with the REST (REpresentational "State" Transfer) architecture. This limitation is known as statelessness.
 
-We have adopted an approach where we do not store authentication details on the client side. Instead, we provide authentication tokens in the headers of each request. This approach ensures that each request operates independently, unaffected by any previous requests made by the same client.
+We have adopted an approach where we do not store authentication details on the client side. Instead, we use a lambda function from the infrastructure: AWS Lambda, which is an event-driven serverless computing platform provided as a service of Amazon Web Services(AWS). Each Lambda function is invoked in isolation and has no knowledge of previous or future invocations, which makes it stateless and secure. Any state that needs to be maintained across invocations can be stored in external data storage services such as Amazon S3, DynamoDB, etc.
 
 For example, only an admin, who possesses an admin key, has the authority to perform actions such as retrieving the entire recipient list, adding a recipient, deleting a recipient, and editing recipient details. It is necessary to include the admin token in the header of each API call to perform these actions.
 
@@ -220,7 +220,7 @@ On the other hand, other employees can only view their own data by utilizing the
 :bookmark_tabs:&nbsp;&nbsp;<strong>Details on extra features</strong>
 </summary>
 <bloquote>
-This section lists the additional features that will be graded as part of the API but are not required. In addition to implementing the feature you are also asked to write a short description for each.
+This section lists the additional features that will be graded as part of the API but are not required. In addition to implementing the feature, you are also asked to write a short description for each.
 </bloquote>
 
 </details>
