@@ -179,7 +179,6 @@ ER diagram of the entities.
 
 ---
 
-![er drawio (1)](https://github.com/wink94/email-notification-service/assets/117048443/f060ed83-4627-40cc-b944-f85e37a5721b)
 
 
 
