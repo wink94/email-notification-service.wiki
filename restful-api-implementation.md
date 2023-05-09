@@ -57,18 +57,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |RecipientList   |/v1/notification/email/recipient              |Registering a new recipient for emails                      |GET, POST                      |YES             |
-|RecipientItem       |/v1/notification/email/recipient{recipientID}              |Returning a list of all subscribed recipients                      |GET                      |YES             |
-|getRecipientById     |/v1/notification/email/recipient{recipientID}              |Getting a recipient by ID                    |GET                     |YES             |
-|deleteRecipientById      |/v1/notification/email/recipient{recipientID}              |Deleting a recipient by ID                      |DELETE                      |YES          |
-|updateRecipientById       |/v1/notification/email/recipient{recipientID}              |Updating recipient data                      |PATCH                      |YES          |
-|addTemplates       |v1/notification/email/template/              |Adding a template                      |POST                       |YES            |
-|getAllTemplates      |v1/notification/email/template/{templateID}              |Returns all the templates                       |GET                      |YES             |
-|getTemplateById       |v1/notification/email/template/{templateID}              |Returns a template by ID                      |GET                      |YES             |
-|deleteTemplate      |v1/notification/email/template/{templateID}              |Delete a template by ID                      |DELETE                      |YES             |
-|updateTemplate       |v1/notification/email/template/{templateID}              |Update a template by ID                       |PATCH                      |YES             |
-|pushNotification      |/v1/notification/email/push-notification              |Sending an email to subscribers                      |POST                      |YES             |
-|getAllEmailAudits      |v1/notification/email/push-notification              |Getting all email audits                      |GET                      |YES             |
-|getEmailAuditBySubject       |v1/notification/email/email-subject/:emailSubject'              |Getting all email audits by subject                     |GET             |YES             |
+|RecipientItem       |/v1/notification/email/recipient{recipientID}              |Returning a list of all subscribed recipients                      |GET, POST, DELETE                      |YES             |
+|TemplateList       |v1/notification/email/template/              |Adding a template                      |GET, POST                       |YES            |
+|TemplateItem      |v1/notification/email/template/{templateID}              |Returns all the templates                       |GET, POST, DELETE                      |YES             |
+|Notification      |/v1/notification/email/push-notification              |Sending an email to subscribers                      |POST                      |YES             |
+|EmailAuditList      |v1/notification/email/push-notification              |Getting all email audits                      |GET, POST                      |YES             |
+|EmailAuditListItem       |v1/notification/email/email-subject/:emailSubject'              |Getting all email audits by subject                     |GET, POST, DELETE              |YES             |
 
 
 
