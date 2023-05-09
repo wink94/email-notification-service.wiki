@@ -74,21 +74,14 @@ Client features only support for Admin now.
 
 The below table specifies the API resource/s that cover the client.
 
-| API Name           | Endpoint                         | HTTP Method | Description                               |
+| Usecase           | Resource url                         | Supported Methods |
 |:------------------|:--------------------------------|:-----------|:------------------------------------------|
-| Notification API   | /                               | POST        | Send notification email                   |
-| Notification API   | /                               | GET         | Retrieve all email audit entries          |
-| Notification API   | /email-subject/{emailSubject}   | GET         | Retrieve email audit entry by email subject|
-| Recipient API      | /                               | POST        | Add recipient                              |
-| Recipient API      | /                               | GET         | Retrieve all recipients                    |
-| Recipient API      | /{recipientId}                  | GET         | Retrieve recipient by recipient ID         |
-| Recipient API      | /{recipientId}                  | DELETE      | Delete recipient by recipient ID           |
-| Recipient API      | /{recipientId}                  | PATCH       | Update recipient by recipient ID           |
-| Template API       | /                               | POST        | Add email template                         |
-| Template API       | /                               | GET         | Retrieve all email templates               |
-| Template API       | /{templateId}                   | GET         | Retrieve email template by template ID     |
-| Template API       | /{templateId}                   | DELETE      | Delete email template by template ID       |
-| Template API       | /{templateId}                   | PATCH       | Update email template by template ID       |
+| Create recipient   | v1/notification/email/recipient/ | POST | 
+| Modify/delete recipient   | v1/notification/email/recipient/{recipientID} | PUT, DELETE | 
+| Retrieve all recipient  | v1/notification/email/recipient/   | GET         | 
+| Create template| v1/notification/email/template/ | POST | 
+| Modify/delete template| v1/notification/email/template/{templateID} | PUT, DELETE | 
+| Retrieve all template | v1/notification/email/template/ | GET         | 
 
 ### Functional requirements
 
