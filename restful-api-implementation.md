@@ -360,15 +360,11 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil2: *Write your text here*
 
-There are two types of users currently in the system. Admins and Users
+Authentication refers to the process of verifying the identity of a user before granting access to resources. In this case, AWS Cognito service is used as the authentication provider, with predefined identity and user pools used to manage user access.
 
-Admins have the privilege to perform GET,PUT,POST,DELETE operations on all the resources
+To authenticate a user, the client must send their credentials to the server, which will verify them with AWS Cognito. If the credentials are valid, the server will authorize that the client can use to access resources.
 
-Users only have the ability to GET,PUT operations to their own resources Ex: update their information
 
-Currently Templates and Recipients resources are protected by the authentication schema for admin. It is important that the admin have all the privileges including DELETE and EDIT all the resources.
-
-However, Users should have limited privileges. Users can only view their user data and edit it. User resources GET one user item and PUT endpoints are protected by both Admin and User authentication.
 
 ---
 
