@@ -68,8 +68,6 @@ The Email notification service provides high cohesion and low coupling, enabling
 
 We are using RESTful API to manage recipient data, template data. All the resources have REST endpoints for GET, POST(add), DELETE, and PUT(edit) functionalities.
 
-Application provides facility for employees to access their data, apply for leaves and modify selected fields.
-
 Client features only support for Admin now.
 
 The below table specifies the API resource/s that cover the client.
