@@ -102,7 +102,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
 ---
-![Blank diagram (4)](https://github.com/kravishan/API-Ninjas-UI/assets/125926016/e3e838a4-89ff-4ecc-9dc0-06deb321ea5e)
+![Man drawio (3)](https://github.com/kravishan/API-Ninjas-UI/assets/125926016/0b8c8637-4a88-4c20-95bb-66b2d7b59dd1)
 
 
 
