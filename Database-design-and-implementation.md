@@ -180,7 +180,7 @@ ER diagram that represent relationships among the entities
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Kavindu Ravishan|| 
-|Implementation|Windula Kularatne|| 
-|Implementation|Achira Hendalage|| 
-|Implementation|Sameera Gamage|| 
+|Database Implementation & WiKi|Kavindu Ravishan|10 hours| 
+|Documentation of Database Design & README.md|Windula Kularatne|15 hours| 
+|Database Testing Implementation |Achira Hendalage|10 hours| 
+|Database Testing Documentation|Sameera Gamage|10 hours| 
