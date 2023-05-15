@@ -81,6 +81,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+_We use the JSON type for databases because it allows us to store complex data structures in a single field, making it more efficient and easier to manage. This type is also supported in MySQL, making it a popular choice for web applications. By using JSON, we can avoid the complexity and time-consuming process of creating separate fields for each section of the data, such as 'to', 'cc', and 'bcc' in an email message._
+
 The system consists of three different databases: Recipient Database, Template Email Notification Audit Database, and Template Database.
 
 1. Recipient Database 
