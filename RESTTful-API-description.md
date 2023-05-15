@@ -203,7 +203,7 @@ response = mg_client.send_message(
 
 print(response.status_code)
 print(response.json()) 
-
+```
 
 ---
 
