@@ -215,7 +215,7 @@ For our email notification service, we utilized Amazon Web Services (AWS) as our
 
 * AWS Lambda to cache the email audit entries retrieved from the database. This allowed us to reduce the response time for subsequent requests and avoid making unnecessary database calls. We leveraged the power of Lambda's automatic scaling feature to ensure that our caching layer was always available and responsive, even during times of high traffic.
 
-By leveraging the power and capabilities of these two AWS services, we were able to build a robust and secure email notification service that met the needs of our users.
+By leveraging the power and capabilities of these AWS services, we were able to build a robust and secure email notification service that met the needs of our users.
 
 ### Functional requirements
 
