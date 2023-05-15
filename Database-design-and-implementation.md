@@ -184,3 +184,4 @@ ER diagram that represent relationships among the entities
 |Documentation of Database Design & README.md|Windula Kularatne|15 hours| 
 |Database Testing Implementation |Achira Hendalage|10 hours| 
 |Database Testing Documentation|Sameera Gamage|10 hours| 
+|Discussion |Everybody|12 hours| 
