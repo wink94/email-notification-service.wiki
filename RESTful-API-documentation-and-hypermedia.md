@@ -71,32 +71,32 @@ Start: This is the initial state of the state machine where the API interaction 
 
 Recipient List: This state represents the resource for managing the list of recipients. It supports two actions:
 
-###GET: Retrieves a list of all subscribed recipients.
-###POST: Adds a new recipient to the list.
+### GET: Retrieves a list of all subscribed recipients.
+### POST: Adds a new recipient to the list.
 
 Recipient Item: This state represents a specific recipient item within the recipient list. It supports three actions:
 
-###GET: Retrieves information about a specific recipient using the recipientID.
-###PATCH: Updates the information of a specific recipient.
-###DELETE: Removes a recipient from the list.
+### GET: Retrieves information about a specific recipient using the recipientID.
+### PATCH: Updates the information of a specific recipient.
+### DELETE: Removes a recipient from the list.
 
 Template List: This state represents the resource for managing the list of email templates. It supports two actions:
 
-###GET: Retrieves a list of all saved email templates.
-###POST: Adds a new email template to the list.
+### GET: Retrieves a list of all saved email templates.
+### POST: Adds a new email template to the list.
 
 Template Item: This state represents a specific email template item within the template list. It supports three actions:
 
-###GET: Retrieves information about a specific email template using the templateID.
-###PATCH: Updates the information of a specific email template.
-###DELETE: Removes an email template from the list.
+### GET: Retrieves information about a specific email template using the templateID.
+### PATCH: Updates the information of a specific email template.
+### DELETE: Removes an email template from the list.
 
 Notification: This state represents the action of sending an email notification to subscribed recipients using a specified template. It supports the POST action.
 
 Email Audit List: This state represents the resource for accessing email audit information. It supports two actions:
 
-###GET: Retrieves a list of all email audits.
-###POST: Adds a new email audit to the list.
+### GET: Retrieves a list of all email audits.
+### POST: Adds a new email audit to the list.
 
 These states and their transitions form a flow that allows for managing recipients and email templates, sending notifications, and accessing email audit information within the email notification API.
 
