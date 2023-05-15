@@ -240,6 +240,11 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
+|  Parameter      | Description | Example | Converter    | Conversion |
+|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
+|{RecipientID}   |v1/notification/email/recipient          |                      |GET, POST                      |YES             |
+|{TemplateID}   |v1/notification/email/recipient          |                      |GET, POST                      |YES             |
+
 ---
 
 ### Schema Validation
