@@ -285,4 +285,4 @@ Provide a diagram that shows how the service communicates with other parts in th
 |Client testing |Windula Kularatne|20 hours| 
 |Bug fixing|Achira Hendalage|10 hours| 
 |Wiki|Sameera Gamage|10 hours|
-|Discussion |Everybody|25 hours|  
+|Discussion |Everybody|5 hours|  
