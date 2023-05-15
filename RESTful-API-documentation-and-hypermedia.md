@@ -55,6 +55,14 @@ You can get a maximum of 15 points after completing this section. More detailed 
 Include a state diagram of your application, with all the application states. Each resource must be an application state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image
 
 
+</bloquote>
+
+</details>
+
+---
+
+:pencil2: *Draw here your state machine diagram*
+
 ![Untitled Diagram (2)](https://github.com/wink94/email-notification-service/assets/123941231/b5d8cc8f-9d5b-4d4f-be83-72de781b6395)
 
 The states of this API implementation is shown in the above. 
@@ -86,16 +94,6 @@ Email Audit List: This state represents the resource for accessing email audit i
 GET: Retrieves a list of all email audits.
 POST: Adds a new email audit to the list.
 These states and their transitions form a flow that allows for managing recipients and email templates, sending notifications, and accessing email audit information within the email notification API.
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Draw here your state machine diagram*
-
-![Untitled Diagram (1)](https://github.com/wink94/email-notification-service/assets/123941231/b856a2ba-251c-4fd4-8202-46112000ed02)
 
 ---
 
