@@ -160,3 +160,4 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |API testing |Windula Kularatne|15 hours| 
 |Implementation|Achira Hendalage|10 hours| 
 |Documentation & implementation |Sameera Gamage|20 hours| 
+|Discussion |Everybody|5 hours| 
