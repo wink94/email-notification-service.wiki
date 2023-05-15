@@ -169,6 +169,41 @@ Can be considered. SendGrid offers features like, email templates, delivery opti
 
 All these services are working with interfaces which are used to interact with the email service providers infrastructure. What these APIs do is make things easy and surpass any complexities of managing email servers and filtering spam emails and other user defined tasks related to email services. For example, in an E-commerce web site, if the owner wants to send an email notification to the customers about their purchases or about new products, or even a specific notification when they purchase something, an email notification service can be used to automate that process. Usually, the API service requests an account of the owner and then they provide the API key to operate the service in the web site. Then after integrating the service in the web site, the owner can automate the email service requirements in the web site. In most of the occasions, a set of back end coding should be integrated in the web site back end for these services to work.
 
+For an example, MailGun is taken to discuss about client examples.
+
+Here are a few examples of popular clients and libraries that can be used to interact with the Mailgun API:
+
+cURL: 
+
+cURL is a command-line tool that allows making HTTP requests. Developers can use cURL to interact with the Mailgun API directly from the command line or within scripts. Here's an example cURL command to send an email using the Mailgun API: 
+
+curl -s --user 'api:YOUR_API_KEY' \
+    https://api.mailgun.net/v3/YOUR_DOMAIN_NAME/messages \
+    -F from='Sender Name <sender@example.com>' \
+    -F to='recipient@example.com' \
+    -F subject='Example Subject' \
+    -F text='Hello, this is the email content.'
+
+Mailgun Python Library: 
+
+Mailgun provides an official Python library that simplifies the integration with the Mailgun API. Developers can install the library using pip and leverage its functions and classes to send emails, manage mailing lists, and handle other email-related tasks. Here's an example of sending an email using the Mailgun Python library.
+
+import requests
+from mailgun.api_client import Client
+
+mg_client = Client(domain='YOUR_DOMAIN_NAME', api_key='YOUR_API_KEY')
+
+response = mg_client.send_message(
+    from_email='sender@example.com',
+    to=['recipient@example.com'],
+    subject='Example Subject',
+    text='Hello, this is the email content.'
+)
+
+print(response.status_code)
+print(response.json())
+
+
 
 ---
 
