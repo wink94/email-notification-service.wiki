@@ -246,8 +246,8 @@ The framework provides URL Converters as a practical method of converting string
 
 |  Parameter      | Description | Example | Converter    | Conversion |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|{RecipientID}   |v1/notification/email/recipient          |                      |GET, POST                      |YES             |
-|{TemplateID}   |v1/notification/email/recipient          |                      |GET, POST                      |YES             |
+|{RecipientID}   |ID of the Recipient          |R-001                      |GET, POST                      |YES             |
+|{TemplateID}   |ID of the Template          |T-001                      |GET, POST                      |YES             |
 
 ---
 
