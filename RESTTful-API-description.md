@@ -220,3 +220,4 @@ print(response.json())
 |Write overview and the main concept of some features, draw a simple diagram, and state some API uses|Windula Kularatne|40 hours| 
 |Describe APIs to be implemented, APIs features, relationships, implications, and related work|Achira Hendalage|25 hours| 
 |Writing basic overviews on different API features. Further explaining the assigned API uses, describing their functions and relationships.|Sameera Gamage|20 hours| 
+|Discussion |Everybody|20 hours| 
