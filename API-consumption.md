@@ -74,13 +74,13 @@ The below table specifies the API resource/s that cover the client.
 
 | Usecase           | Resource url                         | Supported Methods |
 |:------------------|:--------------------------------|:-----------|
-| Create recipient   | v1/notification/email/recipient/ | POST | 
-| Modify/delete recipient   | v1/notification/email/recipient/{recipientID} | PUT, DELETE | 
+| Add recipient   | v1/notification/email/recipient/ | POST | 
+| Modify/delete recipient   | v1/notification/email/recipient/{recipientID} | PATCH, DELETE | 
 | Retrieve all recipient  | v1/notification/email/recipient/   | GET         | 
-| Create template| v1/notification/email/template/ | POST | 
-| Modify/delete template| v1/notification/email/template/{templateID} | PUT, DELETE | 
+| Add template| v1/notification/email/template/ | POST | 
+| Modify/delete template| v1/notification/email/template/{templateID} | PATCH, DELETE | 
 | Send a Notification | v1/notification/email/push-notification | POST | 
-| Retrieve all email audits | v1/notification/email/push-notification | GET, POST | 
+| Retrieve all email audits | v1/notification/email/push-notification | GET | 
 
 ### Functional requirements
 
