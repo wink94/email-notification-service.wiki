@@ -382,9 +382,9 @@ To authenticate a user, the client must send their credentials to the server, wh
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Kavindu Ravishan|| 
-|Implementation|Windula Kularatne|| 
-|Implementation|Achira Hendalage|| 
-|Implementation|Sameera Gamage|| 
+|Design and implementation|Kavindu Ravishan|5 hours| 
+|RESTful API design |Windula Kularatne|10 hours| 
+|State Diagram & Wiki |Achira Hendalage|15 hours| 
+|Implementation|Sameera Gamage|5 hours| 
 
 
