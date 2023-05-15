@@ -173,22 +173,22 @@ For an example, MailGun is taken to discuss about client examples.
 
 Here are a few examples of popular clients and libraries that can be used to interact with the Mailgun API:
 
-cURL: 
+### cURL: 
 
 cURL is a command-line tool that allows making HTTP requests. Developers can use cURL to interact with the Mailgun API directly from the command line or within scripts. Here's an example cURL command to send an email using the Mailgun API: 
 
-curl -s --user 'api:YOUR_API_KEY' \
+`curl -s --user 'api:YOUR_API_KEY' \
     https://api.mailgun.net/v3/YOUR_DOMAIN_NAME/messages \
     -F from='Sender Name <sender@example.com>' \
     -F to='recipient@example.com' \
     -F subject='Example Subject' \
-    -F text='Hello, this is the email content.'
+    -F text='Hello, this is the email content.'`
 
-Mailgun Python Library: 
+### Mailgun Python Library: 
 
 Mailgun provides an official Python library that simplifies the integration with the Mailgun API. Developers can install the library using pip and leverage its functions and classes to send emails, manage mailing lists, and handle other email-related tasks. Here's an example of sending an email using the Mailgun Python library.
 
-import requests
+`import requests
 from mailgun.api_client import Client
 
 mg_client = Client(domain='YOUR_DOMAIN_NAME', api_key='YOUR_API_KEY')
@@ -202,7 +202,7 @@ response = mg_client.send_message(
 
 print(response.status_code)
 print(response.json())
-
+`
 
 
 ---
