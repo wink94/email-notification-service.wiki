@@ -188,7 +188,7 @@ cURL is a command-line tool that allows making HTTP requests. Developers can use
 
 Mailgun provides an official Python library that simplifies the integration with the Mailgun API. Developers can install the library using pip and leverage its functions and classes to send emails, manage mailing lists, and handle other email-related tasks. Here's an example of sending an email using the Mailgun Python library.
 
-`import requests
+> import requests
 from mailgun.api_client import Client
 
 mg_client = Client(domain='YOUR_DOMAIN_NAME', api_key='YOUR_API_KEY')
@@ -201,8 +201,7 @@ response = mg_client.send_message(
 )
 
 print(response.status_code)
-print(response.json())
-`
+print(response.json())> 
 
 
 ---
