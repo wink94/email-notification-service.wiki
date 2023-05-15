@@ -54,7 +54,38 @@ You can get a maximum of 15 points after completing this section. More detailed 
 <bloquote>
 Include a state diagram of your application, with all the application states. Each resource must be an application state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image
 
-<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
+
+![Untitled Diagram (2)](https://github.com/wink94/email-notification-service/assets/123941231/b5d8cc8f-9d5b-4d4f-be83-72de781b6395)
+
+The states of this API implementation is shown in the above. 
+
+Start: This is the initial state of the state machine where the API interaction begins.
+
+Recipient List: This state represents the resource for managing the list of recipients. It supports two actions:
+
+GET: Retrieves a list of all subscribed recipients.
+POST: Adds a new recipient to the list.
+Recipient Item: This state represents a specific recipient item within the recipient list. It supports three actions:
+
+GET: Retrieves information about a specific recipient using the recipientID.
+PATCH: Updates the information of a specific recipient.
+DELETE: Removes a recipient from the list.
+Template List: This state represents the resource for managing the list of email templates. It supports two actions:
+
+GET: Retrieves a list of all saved email templates.
+POST: Adds a new email template to the list.
+Template Item: This state represents a specific email template item within the template list. It supports three actions:
+
+GET: Retrieves information about a specific email template using the templateID.
+PATCH: Updates the information of a specific email template.
+DELETE: Removes an email template from the list.
+Notification: This state represents the action of sending an email notification to subscribed recipients using a specified template. It supports the POST action.
+
+Email Audit List: This state represents the resource for accessing email audit information. It supports two actions:
+
+GET: Retrieves a list of all email audits.
+POST: Adds a new email audit to the list.
+These states and their transitions form a flow that allows for managing recipients and email templates, sending notifications, and accessing email audit information within the email notification API.
 
 </bloquote>
 
@@ -131,4 +162,3 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |API testing |Windula Kularatne|15 hours| 
 |Implementation|Achira Hendalage|10 hours| 
 |Documentation & implementation |Sameera Gamage|20 hours| 
-|Discussion |Everybody|21 hours| 
