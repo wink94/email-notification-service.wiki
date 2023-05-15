@@ -177,12 +177,14 @@ Here are a few examples of popular clients and libraries that can be used to int
 
 cURL is a command-line tool that allows making HTTP requests. Developers can use cURL to interact with the Mailgun API directly from the command line or within scripts. Here's an example cURL command to send an email using the Mailgun API: 
 
-`curl -s --user 'api:YOUR_API_KEY' \
+```python
+curl -s --user 'api:YOUR_API_KEY' \
     https://api.mailgun.net/v3/YOUR_DOMAIN_NAME/messages \
     -F from='Sender Name <sender@example.com>' \
     -F to='recipient@example.com' \
     -F subject='Example Subject' \
-    -F text='Hello, this is the email content.'`
+    -F text='Hello, this is the email content.'
+```
 
 ### Mailgun Python Library: 
 
