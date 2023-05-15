@@ -101,8 +101,8 @@ This section is important because it outlines the concepts that you will later i
 ---
 This email service is a friendly and effective tool designed to help organizations connect with their audience and drive engagement through personalized email campaigns. With its user-friendly interface and flexible communication capabilities, it's easy for users to create and manage email newsletters. This service can be also used to internally notify other services In the event of a internal system failure.
 
-![Architecture Diagram](./architecutre.png)
-![overviewlast](https://github.com/wink94/email-notification-service/assets/117048443/7774f022-b6ec-4562-83ed-91fd37dbba99)
+
+![overviewlast](https://github.com/wink94/email-notification-service/assets/117048443/315ccfc1-c31f-4301-8d4a-e7a2043089ee)
 
 
 ## API uses
