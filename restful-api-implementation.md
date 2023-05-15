@@ -240,6 +240,8 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
+URL converters, also known as parameter serializers or query string builders, play an important role in APIs. They are essential tools for generating and manipulating URLs with dynamic parameters, making API requests more flexible and versatile
+
 The framework provides URL Converters as a practical method of converting string parameters in URLs to JavaScript objects. To prevent repeating the process of collecting the objects from the database in the method body, we have used a couple of URL converters.
 
 |  Parameter      | Description | Example | Converter    | Conversion |
