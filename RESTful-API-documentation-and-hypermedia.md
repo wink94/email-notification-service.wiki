@@ -127,7 +127,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Kavindu Ravishan|| 
-|Implementation|Windula Kularatne|| 
-|Implementation|Achira Hendalage|| 
-|Implementation|Sameera Gamage|| 
+|Resources implementation|Kavindu Ravishan|4 hours| 
+|API testing |Windula Kularatne|6 hours| 
+|Implementation|Achira Hendalage|4 hours| 
+|Documentation & implementation |Sameera Gamage|10 hours| 
