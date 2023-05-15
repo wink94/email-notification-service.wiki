@@ -386,5 +386,6 @@ To authenticate a user, the client must send their credentials to the server, wh
 |RESTful API design |Windula Kularatne|10 hours| 
 |implementation & Wiki |Achira Hendalage|30 hours| 
 |Implementation|Sameera Gamage|5 hours| 
+|Discussion |Everybody|15 hours| 
 
 
