@@ -139,8 +139,6 @@ For all resources you must cover:
 
 To access the Swagger documentation, click [here](https://github.com/wink94/email-notification-service/blob/template-impl-sameera/html-client-generated/openapi.json).
 
-<iframe src="/wink94/email-notification-service/blob/template-impl-sameera/html-client-generated/index.html" style="width: 100%; height: 800px;"></iframe>
-
 
 ---
 
