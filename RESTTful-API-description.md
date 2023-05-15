@@ -216,7 +216,7 @@ print(response.json())
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Kavindu Ravishan|| 
-|Implementation|Windula Kularatne|| 
-|Implementation|Achira Hendalage|| 
-|Implementation|Sameera Gamage|| 
+|Finding client example of the API & stating API uses & defining main functionalities and relationships among them|Kavindu Ravishan|20 hours| 
+|Write overview and the main concept of some features, draw a simple diagram, and state some API uses|Windula Kularatne|40 hours| 
+|Describe APIs to be implemented, APIs features, relationships, implications, and related work|Achira Hendalage|20 hours| 
+|Writing basic overviews on different API features. Further explaining the assigned API uses, describing their functions and relationships.|Sameera Gamage|20 hours| 
