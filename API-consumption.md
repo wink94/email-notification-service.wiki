@@ -281,7 +281,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Client application & Wiki |Kavindu Ravishan|30 hours| 
+|Client application & Wiki |Kavindu Ravishan|25 hours| 
 |Client testing |Windula Kularatne|20 hours| 
 |Bug fixing|Achira Hendalage|10 hours| 
 |Wiki|Sameera Gamage|10 hours| 
