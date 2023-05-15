@@ -240,6 +240,8 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
+The framework provides URL Converters as a practical method of converting string parameters in URLs to JavaScript objects. To prevent repeating the process of collecting the objects from the database in the method body, we have used a couple of URL converters.
+
 |  Parameter      | Description | Example | Converter    | Conversion |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |{RecipientID}   |v1/notification/email/recipient          |                      |GET, POST                      |YES             |
