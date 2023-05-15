@@ -64,6 +64,8 @@ Include a state diagram of your application, with all the application states. Ea
 
 :pencil2: *Draw here your state machine diagram*
 
+![Untitled Diagram (1)](https://github.com/wink94/email-notification-service/assets/123941231/b856a2ba-251c-4fd4-8202-46112000ed02)
+
 ---
 
 ## API Documentation
