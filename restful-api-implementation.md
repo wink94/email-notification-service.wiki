@@ -56,7 +56,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|RecipientList   |v1/notification/email/recipient              |Returns a list of all subscribed recipients and adds a recipent to the list                      |GET, POST                      |YES             |
+|RecipientList   |v1/notification/email/recipient              |Returns a list of all subscribed recipients and adds a recipient to the list                      |GET, POST                      |YES             |
 |RecipientItem       |v1/notification/email/recipient/{recipientID}              |Adding/Updating/Deleting a recipient to/on/from the list                      |GET, PATCH, DELETE                      |YES             |
 |TemplateList       |v1/notification/email/template/              |Returns a list of all saved templates  and adds a template to the list                     |GET, POST                       |YES            |
 |TemplateItem      |v1/notification/email/template/{templateID}              |Adding/Updating/Deleting a template to/on/from the list                       |GET, PATCH, DELETE                      |YES             |
