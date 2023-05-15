@@ -144,7 +144,7 @@ However, some of the exercises were challenging to understand, and we sometimes 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Kavindu Ravishan|| 
-|Implementation|Windula Kularatne|| 
-|Implementation|Achira Hendalage|| 
-|Implementation|Sameera Gamage|| 
+|Future Work|Kavindu Ravishan|2 hour| 
+|Lessons learnt|Windula Kularatne|2 hour| 
+|Comments about the project|Achira Hendalage|2 hour| 
+|Comments about the course|Sameera Gamage|2 hour| 
