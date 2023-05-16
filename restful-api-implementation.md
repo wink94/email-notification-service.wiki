@@ -244,10 +244,10 @@ URL converters, also known as parameter serializers or query string builders, pl
 
 The framework provides URL Converters as a practical method of converting string parameters in URLs to JavaScript objects. To prevent repeating the process of collecting the objects from the database in the method body, we have used a couple of URL converters.
 
-|  Parameter      | Description | Example | Converter    | Conversion |
+|  Parameter      | Description | Example | Converter    |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|
-|{RecipientID}   |ID of the Recipient          |001                      |Recipient Converter                     |
-|{TemplateID}   |ID of the Template          |001                      |Template Converter                     |
+|{RecipientID}   |ID of the Recipient          |001                      |Recipient Converter|
+|{TemplateID}   |ID of the Template          |001                      |Template Converter  |
 
 ---
 
