@@ -165,7 +165,7 @@ Some of the reasoning behind selecting this kind of format are:
 * It was already introduced in the course material
 * It has error-handling capabilities
 
-|**Task** | **Student**|**Estimated time**|
+|**Task** | **Student**|**Description**|
 |:------: |:----------:|:----------------:|
 |self|[http://localhost:3031/v1/notification/email/template/1"](http://localhost:3031/v1/notification/email/template/1%22)|Getting a single template item|
 
