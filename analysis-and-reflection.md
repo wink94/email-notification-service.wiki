@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 :pencil2: *Write here your text*
 ---
 
-In retrospect, there are a few things we would have done differently if we started the email notification service project after the course ends. One of the main things we realized is the importance of considering the end user's workflows when designing the API. During the initial development phase, we focused on building the API to handle the core functionalities of the service without taking into account the user's perspective. This led to some challenges when developing the client application as we had to provide additional information to the client to overcome some of the issues.
+One of the main things we realized is the importance of considering the end user's workflows when designing the API. During the initial development phase, we focused on building the API to handle the core functionalities of the service without taking into account the user's perspective. This led to some challenges when developing the client application as we had to provide additional information to the client to overcome some of the issues.
 
 Another lesson learned is the importance of testing and debugging early on in the development process. Although we were able to deliver the project on time, we encountered some issues during the testing phase that required additional time and effort to resolve. If we had dedicated more time to testing and debugging early on, we could have avoided some of these issues.
 
