@@ -125,7 +125,7 @@ Web Applicatiom
 
  - The front-end react application remains the main way to interact with the API and use its functionalities 
  - The application allows admins to create/delete/modify templates through the app and it allows users to send emails.
-
+ - Allows admins to view all the recipient & template data
 API
 
  - Email marketing campaigns: You can use your API to create and send newsletters to your email subscribers for marketing campaigns.
