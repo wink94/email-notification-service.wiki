@@ -121,13 +121,16 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: *Write your text here*
 
-Web Applicatiom
+Web Application
 
  - The front-end react application remains the main way to interact with the API and use its functionalities 
  - The application allows admins to create/delete/modify templates through the app and it allows users to send emails.
- - Allows admins to view all the recipient & template data
+ - Allows admins to view all the recipient & template data.
+
+
 API
 
+ - Sending emails with templates across large crowd groups for the applications such as newsletters/invoicing/notifications etc.
  - Email marketing campaigns: You can use your API to create and send newsletters to your email subscribers for marketing campaigns.
 
  - News updates: Use the API to send news updates or notifications to your subscribers. For example, you could send out a daily or weekly newsletter with curated news articles.
