@@ -167,7 +167,7 @@ Some of the reasoning behind selecting this kind of format are:
 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Design and implementation|Kavindu Ravishan|5 hours|
+|self|[http://localhost:3031/v1/notification/email/template/1"](http://localhost:3031/v1/notification/email/template/1%22)|Getting a single template item|
 
 ---
 
@@ -175,7 +175,6 @@ Some of the reasoning behind selecting this kind of format are:
 |**Role** | **Reference URL**|**Description**|
 |:------: |:----------:|:----------------:|
 |Resources implementation|Kavindu Ravishan|10 hours| 
-|self|[http://localhost:3031/v1/notification/email/template/1"](http://localhost:3031/v1/notification/email/template/1%22)|Getting a single template item| 
 |Implementation|Achira Hendalage|10 hours| 
 |Documentation & implementation |Sameera Gamage|20 hours| 
 |Discussion |Everybody|5 hours| 
