@@ -158,6 +158,12 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <em>Write your text here </em>
 
+For hypermedia, since there is not as much support in JavaScript as in Python, we have used a custom implementation. However, we have used it and we have made it similar to Mason format which was discussed in the exercies.
+
+Some of the reasoning behind selecting this kind of format are:
+* Based on json format which is easy to comprehend.
+* It was already introduced in the course material
+* It has error handling capabilities
 
 ---
 
