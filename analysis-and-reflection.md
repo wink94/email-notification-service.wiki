@@ -91,7 +91,7 @@ In retrospect, there are a few things we would have done differently if we start
 
 Another lesson learned is the importance of testing and debugging early on in the development process. Although we were able to deliver the project on time, we encountered some issues during the testing phase that required additional time and effort to resolve. If we had dedicated more time to testing and debugging early on, we could have avoided some of these issues.
 
-Overall, we have gained valuable experience working with various technologies such as AWS Lambda, AWS Cognito, AWS SES, and Node js. We also learned the importance of using proper documentation tools such as Swagger and MASON formats to simplify the development process and ensure consistency in the API.
+Overall, we have gained valuable experience working with various technologies such as AWS Lambda, AWS Cognito, AWS SES, and Node js. We also learned the importance of using proper documentation tools such as Swagger to simplify the development process and ensure consistency in the API.
 
 ## Comments about the project
 <details>
