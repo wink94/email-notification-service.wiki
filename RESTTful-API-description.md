@@ -165,7 +165,6 @@ In addition to that, These email notification API s are used to send automated e
 
     SendGrid
     Mailgun
-    Amazon SES
     Twilio SendGrid EMail API
 
 Can be considered. SendGrid offers features like, email templates, delivery optimizations and email analytics. Mailgun has features like email validation, spam filtering, and sending bulk emails. Then Amazon SES service provides scalable services mostly business oriented. Finally the Twilio SendGrid email API is a cloud based email API and this allows the users to send and receive emails from and to their applications.
