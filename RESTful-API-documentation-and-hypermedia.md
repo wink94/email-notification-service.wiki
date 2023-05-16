@@ -167,7 +167,11 @@ Some of the reasoning behind selecting this kind of format are:
 
 |**Task** | **Student**|**Description**|
 |:------: |:----------:|:----------------:|
-|self|[http://localhost:3031/v1/notification/email/template/1"](http://localhost:3031/v1/notification/email/template/1%22)|Getting a single template item|
+|template-self|[http://localhost:3031/v1/notification/email/template/1"](http://localhost:3031/v1/notification/email/template/1%22)|Getting a single template item|
+|template-collection|[http://localhost:3031/v1/notification/email/template/"](http://localhost:3031/v1/notification/email/template/1%22)|Getting all templates|
+|recipient-self|[http://localhost:3031/v1/notification/email/recipient/1"](http://localhost:3031/v1/notification/email/recipient/1%22)|Getting a single template item|
+|recipient-collection|[http://localhost:3031/v1/notification/email/recipient/"](http://localhost:3031/v1/notification/email/recipient/1%22)|Getting all recipients|
+
 
 ---
 
