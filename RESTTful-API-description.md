@@ -57,7 +57,12 @@ A really short version of an overview of the RESTful Web API could be:
 ---
 :pencil2: *Write your description here*
 ---
-Email notification service is an API that is vital for almost any organization or industry that communicates with a customer base. The 
+Email notification service is an API that is vital for almost any organization or industry that communicates with a customer base. The main goal of this API is to provide a platform for the users as well as admins of an organization to communicate effectively with each other as well as examine their user data. The API comes with a web application where the users as well as admins are able to add Recipient and Template information to the database of the system. Access to the API is only provided after verifying the user credentials using an external service(AWS Cognito), after then the users are given different levels of access depending on their role(Admin/User). Some of the key components  of the API and their details are as follows:
+
+* Notifications - Allows users/admins to send notifications.
+* Templates - Allows users/admins to add/delete/modify templates.
+* Recipients - Allows users/admins to add/delete/modify recipients.
+* Audits - Allows admins to manage the services.
 
 In today's world, email notification APIs are becoming increasingly important as they provide a reliable and efficient way for organizations to communicate with their customers. With the rise of e-commerce and online services, this email notification service can be easily used to improve their customer experience and keep their customers informed.
 
