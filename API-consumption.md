@@ -234,8 +234,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 :pencil2: *Put your diagram here*
 
 ---
-[Blank diagram.pdf](https://github.com/wink94/email-notification-service/files/11558031/Blank.diagram.pdf)
-
+![Blank diagram (5)](https://github.com/wink94/email-notification-service/assets/125926016/14aae9c8-8e62-4b3e-8aa6-2b7f988beb46)
 
 |**Request** | **Method**|**Response**|**Response Data**|
 |:------: |:----------:|:----------------:|:----------------:|
