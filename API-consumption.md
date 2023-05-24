@@ -62,9 +62,7 @@ You must provide a description of the application. You must clarify which are th
 :pencil2: *Write here your application description*
 
 ---
-The Email notification service API is a crucial tool for organizations seeking to communicate with their customer base effectively. This API enables companies to send bulk emails, which is an efficient way to keep customers informed and improve their experience. The Email notification service is a microservice that can be integrated into a larger system, such as the university Moodle email service, to streamline the communication process and simplify information tracking.
-
-The Email notification service provides high cohesion and low coupling, enabling other services in the system to consume it efficiently. With this API, organizations can quickly send emails to their users and programmers in case of system issues. The service ensures that a large number of emails are sent efficiently and effectively, saving time and enhancing productivity. The Email notification service API is flexible, and its specific implementation details and usage guidelines are not restricted, allowing organizations to customize it as per their needs.
+The Email notification service API is a crucial tool for organizations seeking to communicate with their customer base effectively. This app enables companies to send bulk emails, which is an efficient way to keep customers informed and improve their experience. The Email notification service provides high cohesion and low coupling, enabling other services in the system to consume it efficiently. With this API, organizations can quickly send emails to their users and programmers in case of system issues. The service ensures that a large number of emails are sent efficiently and effectively, saving time and enhancing productivity.
 
 We are using RESTful API to manage recipient data, template data. All the resources have REST endpoints for GET, POST(add), DELETE, and PUT(edit) functionalities.
 
